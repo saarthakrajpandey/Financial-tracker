@@ -1,0 +1,4 @@
+# Format: TYPE|DESCRIPTION|AMOUNT
+# TYPE: INC (Income) or EXP (Expense)
+# AMOUNT: Positive decimal number
+
